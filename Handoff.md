@@ -3,6 +3,7 @@
    - ReadDirectory, which looks for all the .txt files in the NURBS folder
    - ReadFromFile, which looks for comma separated values in each .txt file.  
    - Each position has to have a time value, or we can't evaluate our equations for any specific position. I just assigned the next position in the curve to have the next time step. This leads into what went wrong section.
+   - I started filling out the associated work in Advance().
 
  - I also added: 
    - A distance function that takes grid indices. 
